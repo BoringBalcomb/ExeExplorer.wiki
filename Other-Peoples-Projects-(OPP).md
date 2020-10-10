@@ -1,7 +1,6 @@
 
 * win16ne
-* test
-* * [https://github.com/qnighy/win16ne]
+  * [https://github.com/qnighy/win16ne]
 
 * EXE EXplorer
 ** https://www.mitec.cz/exe.html
