@@ -18,3 +18,6 @@
         * [Int 21/AH=4Bh (Table 01609)](http://www.ctyme.com/intr/rb-2939.htm#Table1609)
         * [Int 21/AH=4Bh (Table 01619)](http://www.ctyme.com/intr/rb-2939.htm#Table1619)
         * [Int 21/AH=4Bh (Table 01620)](http://www.ctyme.com/intr/rb-2939.htm#Table1620)
+* [GCK'S FILE SIGNATURES TABLE](https://www.garykessler.net/library/file_sigs.html)
+* [file command - magic - format of the magic file ](https://www.mkssoftware.com/docs/man4/magic.4.asp)
+  * [magic(5) - Linux man page](https://linux.die.net/man/5/magic)
