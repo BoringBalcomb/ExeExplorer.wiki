@@ -1,3 +1,14 @@
+***
+```
+References
+           -> All References
+           -> References to References (e.g., 'TIS OMF' -> 'PharLap 386/Link Reference Manual'
+           -> Authoritative References (e.g., [YES] 'MS-DOS Encyclopedia', [NO] '<faydoc.tripod.com/formats/exe-DOS.htm>')
+           -> Per File-Type
+           -> By Publication/Release Date (AKA Time-Line)
+```
+***
+
 # References
 
 * PC DOS Version 1 Manual
